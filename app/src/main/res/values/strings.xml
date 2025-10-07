@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Nokhrin_lab2</string>
+    <string name="inf_from">From:</string>
+    <string name="inf_to">To:</string>
+    <string name="spinner1">Spinner</string>
+    <string name="spinner2">Spinner2</string>
+    <string name="act_convert">CONVERT</string>
+    <string name="plain_from"> </string>
+    <string name="txt_to">...</string>
+</resources>
