@@ -7,4 +7,7 @@
     <string name="act_convert">CONVERT</string>
     <string name="plain_from"> </string>
     <string name="txt_to">...</string>
+    <string name="rbt_lenght">Length</string>
+    <string name="rbt_weight">Weight</string>
+    <string name="rbt_time">Time</string>
 </resources>

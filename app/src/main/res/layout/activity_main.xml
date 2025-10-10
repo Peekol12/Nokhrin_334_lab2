@@ -9,6 +9,37 @@
     android:orientation="vertical"
     tools:context=".MainActivity">
 
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioGroup
+            android:id="@+id/rgroup"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RadioButton
+                android:id="@+id/rb_len"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rbt_lenght" />
+
+            <RadioButton
+                android:id="@+id/rb_weh"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rbt_weight" />
+
+            <RadioButton
+                android:id="@+id/rb_time"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rbt_time" />
+        </RadioGroup>
+
+    </LinearLayout>
+
     <TextView
         android:id="@+id/tb_nokhrin"
         android:layout_width="wrap_content"
