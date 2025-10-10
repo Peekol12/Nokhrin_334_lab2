@@ -46,22 +46,22 @@ public class MainActivity extends AppCompatActivity {
         etFrom = findViewById(R.id.plain_from);
         tvTo = findViewById(R.id.inf_to);
 
-        // Инициализация RadioButton и RadioGroup
+
         rbtLgth = findViewById(R.id.rb_len);
         rbtTime = findViewById(R.id.rb_time);
         rbtWgh = findViewById(R.id.rb_weh);
         radioGroup = findViewById(R.id.rgroup);
 
-        // Ваш код адаптера
+
         adp = new ArrayAdapter<String>(this, android.R.layout.simple_list_item_1);
 
-        // Начальная загрузка единиц длины (по умолчанию)
+
         loadLengthUnits();
 
         spFrom.setAdapter(adp);
         spTo.setAdapter(adp);
 
-        // Обработчик переключения RadioButton
+
         radioGroup.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() {
             @Override
             public void onCheckedChanged(RadioGroup group, int checkedId) {
@@ -116,7 +116,6 @@ public class MainActivity extends AppCompatActivity {
         String sTo = (String) spTo.getSelectedItem();
         double to = 0.0;
 
-        // Определяем тип конвертации по выбранному RadioButton
         if (rbtLgth.isChecked()) {
             to = convertLength(from, sFrom, sTo);
         } else if (rbtWgh.isChecked()) {
